@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\emilm\\Desktop\\GO\\Informatica - Facultate\\Proiecte_Criptografie\\Substitutie_monoalfabetica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FAEEEBC9-3F80-4716-9CF9-22212CCB439D}|Substitutie_monoalfabetica\\Substitutie_monoalfabetica.csproj|c:\\users\\emilm\\desktop\\go\\informatica - facultate\\proiecte_criptografie\\substitutie_monoalfabetica\\substitutie_monoalfabetica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAEEEBC9-3F80-4716-9CF9-22212CCB439D}|Substitutie_monoalfabetica\\Substitutie_monoalfabetica.csproj|solutionrelative:substitutie_monoalfabetica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\emilm\\Desktop\\GO\\Informatica - Facultate\\Proiecte_Criptografie\\Substitutie_monoalfabetica\\Substitutie_monoalfabetica\\Program.cs",
+              "RelativeDocumentMoniker": "Substitutie_monoalfabetica\\Program.cs",
+              "ToolTip": "C:\\Users\\emilm\\Desktop\\GO\\Informatica - Facultate\\Proiecte_Criptografie\\Substitutie_monoalfabetica\\Substitutie_monoalfabetica\\Program.cs",
+              "RelativeToolTip": "Substitutie_monoalfabetica\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAqwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T18:18:21.025Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

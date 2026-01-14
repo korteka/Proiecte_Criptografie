@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\emilm\\Desktop\\GO\\Informatica - Facultate\\Proiecte_Criptografie\\Cifrul_lui_Cezar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9FE37885-11D0-4BC2-93BA-2419135B11A7}|Cifrul_lui_Cezar\\Cifrul_lui_Cezar.csproj|c:\\users\\emilm\\desktop\\go\\informatica - facultate\\proiecte_criptografie\\cifrul_lui_cezar\\cifrul_lui_cezar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FE37885-11D0-4BC2-93BA-2419135B11A7}|Cifrul_lui_Cezar\\Cifrul_lui_Cezar.csproj|solutionrelative:cifrul_lui_cezar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\emilm\\Desktop\\GO\\Informatica - Facultate\\Proiecte_Criptografie\\Cifrul_lui_Cezar\\Cifrul_lui_Cezar\\Program.cs",
+              "RelativeDocumentMoniker": "Cifrul_lui_Cezar\\Program.cs",
+              "ToolTip": "C:\\Users\\emilm\\Desktop\\GO\\Informatica - Facultate\\Proiecte_Criptografie\\Cifrul_lui_Cezar\\Cifrul_lui_Cezar\\Program.cs",
+              "RelativeToolTip": "Cifrul_lui_Cezar\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T18:16:29.541Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
